@@ -1,0 +1,14 @@
+[workspace]
+channels = ["https://prefix.dev/robostack-jazzy", "https://prefix.dev/conda-forge"]
+platforms = ["linux-64", "osx-arm64", "linux-aarch64"]
+
+[dependencies]
+ros-jazzy-desktop = "*"
+colcon-common-extensions = "*"
+
+[tasks]
+# A simple colcon build task
+build = "colcon build --symlink-install"
+
+[activation]
+env = { "ROS_DOMAIN_ID" = "0" }
